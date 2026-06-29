@@ -1,0 +1,16 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: bnp-demo
+
+bnp:
+  default-scale: "1k"
+  scales:
+    "1k": "jdbc:postgresql://localhost:5432/bnp_1k"
+    "10k": "jdbc:postgresql://localhost:5432/bnp_10k"
+    "100k": "jdbc:postgresql://localhost:5432/bnp_100k"
+    "1M": "jdbc:postgresql://localhost:5432/bnp_1m"
+  db-user: "${BNP_DB_USER:postgres}"
+  db-password: "${BNP_DB_PASSWORD:postgres}"
